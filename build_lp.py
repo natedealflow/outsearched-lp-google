@@ -628,23 +628,26 @@ PRIVACY_SECTIONS = [
       "When you book a call, our scheduling provider collects the details you enter there, such as your name, email, phone and answers to its questions.",
       "When you visit, we and our advertising partners collect standard technical information through cookies and similar tools, such as pages viewed, the ad or link that brought you here (including campaign tags and click IDs), browser and device type, and approximate location from your IP address."]),
     ("How we use it",
-     ["To review your application, contact you about it, schedule and hold your strategy call, and follow up with you by email, phone or text about our services.",
+     ["To review your application, contact you about it, schedule and hold your strategy call, and follow up with you about our services by email, phone, text message or direct mail.",
       "To measure and improve our advertising and this website, including telling Google and Meta when someone applies or books a call so we can see which ads work."]),
     ("Who we share it with",
-     ["We do not sell your personal information. We share it only with service providers that help us run this process: Tally (application form), Calendly (scheduling), GoHighLevel (our customer relationship system), Wistia and Vercel (video), Google (Google Ads and Google Fonts), Meta (the Meta Pixel) and GitHub (website hosting). Each handles your information under its own privacy terms.",
+     ["We share your information only with service providers that help us run this process: Tally (application form), Calendly (scheduling), GoHighLevel (our customer relationship system), Wistia and Vercel (video), Google (Google Ads and Google Fonts), Meta (the Meta Pixel) and GitHub (website hosting). Each handles your information under its own privacy terms.",
       "We may also share information if the law requires it, or as part of a sale or reorganization of our business."]),
-    ("Cookies and ad tracking",
-     ["This site uses the Google Ads tag and the Meta Pixel to measure ad results. You can block or delete cookies in your browser settings, opt out of personalized Google ads at adssettings.google.com, and manage Meta ad preferences in your Facebook or Instagram settings."]),
+    ("Advertising and \"sharing\"",
+     ["We do not sell your personal information for money. The Google Ads tag and the Meta Pixel on our application pages share information about your visit with Google and Meta, which can use it to show you our ads on other sites and apps. Some state privacy laws call this \"sharing\" for cross-context behavioral advertising or \"targeted advertising.\"",
+      "To opt out of this sharing, email admin@outsearched.com with \"Opt out of ad sharing.\" You can also block or delete cookies in your browser settings, opt out of personalized Google ads at adssettings.google.com, and manage Meta ad preferences in your Facebook or Instagram settings."]),
     ("Texts and calls",
      ["If you give us your phone number, we may call or text you about your application and your call. Message and data rates may apply. Reply STOP to any text to opt out."]),
+    ("Stopping contact",
+     ["You can ask us to stop contacting you at any time. Reply to the message, reply STOP to a text, tell us on the call, or email admin@outsearched.com. So that we don't contact you again, we keep a minimal record of people who opt out (such as name, company and the contact details we used) indefinitely."]),
     ("How long we keep it",
-     ["We keep your information for as long as we need it for the purposes above or as required by law, then delete it."]),
+     ["We keep personal information only as long as we need it for the purposes above, and generally for no more than 24 months after our last contact with you, unless the law requires longer or you ask us to delete it sooner. The minimal opt-out record described above is kept indefinitely so we don't contact you again."]),
     ("Your choices",
-     ["You can ask us to access, correct or delete your personal information, or to stop contacting you, by emailing nate@outsearched.com. Depending on where you live, you may have additional rights under state law, and we will honor them."]),
+     ["You can ask us to access, correct or delete your personal information by emailing admin@outsearched.com. Depending on where you live, you may have additional rights under state law, and we will honor them."]),
     ("Security",
      ["We use reasonable measures to protect your information, but no method of sending or storing data is completely secure."]),
     ("Changes and contact",
-     ["We may update this policy from time to time and will post the new version on this page. Questions: nate@outsearched.com, OutSearched, LLC, Austin, TX."]),
+     ["We may update this policy from time to time and will post the new version on this page. Questions: admin@outsearched.com, OutSearched, LLC, Austin, TX 78704."]),
 ]
 
 
@@ -681,7 +684,7 @@ def privacy_page(v):
 <main class="legal">
   <div class="wrap">
     <h1>Privacy policy</h1>
-    <p class="upd">Last updated November 9, 2026</p>
+    <p class="upd">Last updated December 24, 2026</p>
     {body}
   </div>
 </main>
